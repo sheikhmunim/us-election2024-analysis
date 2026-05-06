@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Compressed archives
+*.zip
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# Claude Code
+.claude/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

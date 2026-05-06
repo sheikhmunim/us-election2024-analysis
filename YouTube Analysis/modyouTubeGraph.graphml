@@ -1,0 +1,1620 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="katz" attr.type="double"/>
+<key id="d0" for="node" attr.name="eigen" attr.type="double"/>
+<graph edgedefault="directed"><node id="Brian Tyler Cohen">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@mollyesewebster4917">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bouncyfun3">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@catherineottilio3273">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@WhitlowEntertainmentBureau">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ryanfauth3790">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@geezzyy_8162">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@clydehinman7810">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@SimonMatthews-h8k">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@romandevivo1163">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Urliterallystupid">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Jimmy Kimmel Live">
+  <data key="d0">0.7071117792925151</data>
+  <data key="d1">0.1449403674813959</data>
+</node>
+<node id="@toqtoq3361">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@d.99nightwing">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@alenjenkins6121">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@kevin10000">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@MikeSavage-i9r">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@kevinvaughan5932">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cherylgrec9701">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Volk-ei9bx">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@jesper1406">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@michiganspencer6920">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="The Economist">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@CatherineTownsleyWilson">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@trdhuy.00">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@onehellofafisherman9629">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@VictorKing-xo5ub">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@meimei4469">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@badabing8884">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@c1b8">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@JM-hb2xf">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cristiansoutside">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Jouc-5">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="David Pakman Show">
+  <data key="d0">7.325070353557499e-05</data>
+  <data key="d1">0.14440606504074516</data>
+</node>
+<node id="@lynnjenkins8732">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Sacha53Silver91">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@iscadean6038">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@lisbeth6911">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cymaz100">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@breadyegg">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@paulbird3235">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@nomis777">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@micahfoley9572">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="CNN">
+  <data key="d0">8.97721510533797e-06</data>
+  <data key="d1">0.12996545853667063</data>
+</node>
+<node id="@attacksnake">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@TheMadmacs">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@whithornanddistrictburnscl612">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@gregmuni8162">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@JoeyKeo-rm3kw">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@erictrungraoulvo-ha9812">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@FaliduTwaibu-zu2sz">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@my.0224">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Jesse Dollemore">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@WelstonDatcher">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@DavidMcDonald-z4u">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@maxtornogood">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@MrJoebotello">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ralphhodges4358">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@catherinephonevalencia2937">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@jeanettefurneau4579">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@leejohnson130">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@pc2908">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@mick7even">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@darshanakaivalya8748">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@stephanefematioh4022">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@The19610211">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ayoutubehandle11">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@marciabryan9856">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Trec-do3rg">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Chukichev.Scientificmyths">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cal6696">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@kevincarrillo7005">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@thedavidpakmanshow">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@LeftyCrusher9000">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@mastakrafsta">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@shareefpeoples5317">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@stlrecon2475">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tammyjohnson8924">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@jstaszak100">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@beatch42">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bradhawk182">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@simplyentertaiment5330">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@maryannfarleymusic">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@John-c1m8d">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@philb4462">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@paulcunningham230">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@hienmango">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@AscheWholeProductions">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@kakeup">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@nathanjedrej792">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="MeidasTouch">
+  <data key="d0">1.0030878850095943e-05</data>
+  <data key="d1">0.139592529539387</data>
+</node>
+<node id="@DelorisCardine-d9x">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@DanielYudess">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@retrotony4119">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@EEEDWARDS">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ominkan3129">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@grammysal">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@or123and">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Sommers234">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@sp8vision">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Valuetainment">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@joebruzzese9288">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Jkrstulovich">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@user-cptpwp">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@joscreemers4360">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Kingleon01n">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@whatsgoingon1011">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@lmoney041">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Psidream1337">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@dibbyd1199">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@onethou9014">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="The Chris Cuomo Project">
+  <data key="d0">0.00011276309396399905</data>
+  <data key="d1">0.10445372037947233</data>
+</node>
+<node id="@chriscuomo">
+  <data key="d0">8.97721510533797e-06</data>
+  <data key="d1">0.12996545853667063</data>
+</node>
+<node id="@slaypner4997">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@billkeaveney1526">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bamagirl5454">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@JustAguy_Melo">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Aboynamedsue7-cm">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@KarlaO1986">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@edcarrasco4093">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@christopher33445">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@InternetSearchBibleErrors">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@in-spir4197">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@PauloDanielCosta-yq2gl">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ausragumbeleviciene5416">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@renjiththariath7831">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tomkruk2585">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@rebelliousbrands3253">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tessab2800">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@RyanJ-e7q">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@123m-n5g">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Zdashable">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@dawhite115">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@hannesvisagie7558">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@jrl9319">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ojd333">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@IFYOUWANTITGOGETIT">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@harlanjackson6112">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@GrantLeeEdwards">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tposeinify">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@hamhead2765">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ShannonJacobs0">
+  <data key="d0">0.7071017694869396</data>
+  <data key="d1">0.05348319295559065</data>
+</node>
+<node id="@hootanm9090">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Cozyriots">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@merrandakimble2196">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@OtaconProductionsUSA">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cinderspaced4257">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@stevelaferney3579">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@iwantcheesypuffs">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Fox News">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@britastertern-gill4961">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@hockleongngajoshua9627">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@dorothylambert5223">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Ralph94967">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@robertmarshall8277">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@davidharris30">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@andyq752">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Jason_Vols">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@يوسفسلهامي-ز6ح">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@gusman37">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="FRANCE 24">
+  <data key="d0">4.235728253927083e-06</data>
+  <data key="d1">0.08664363902444709</data>
+</node>
+<node id="@innocentstate">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@HectorKADJA">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@aidabusch852">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@HommeTerre">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@marinechollet7060">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@justinlungunya8959">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@stevecochrane9531">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Martin-r8w1x">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="NowThis Impact">
+  <data key="d0">4.235728253927083e-06</data>
+  <data key="d1">0.08664363902444709</data>
+</node>
+<node id="@MarcDodson-z5m">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@RandyReagan-k4f">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@lwh7301">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@daringmore6892">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@goatmealcookies7421">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@americansagainsttrump1337">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@LGAussie">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@actors504">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Sky News">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@k.l7524">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Morning404">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Handlebar-MustDash">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@menchiemartinez6905">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@chaddrake1276">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Islam-o1m1l">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@LisaPavelka">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@paulpanther5030">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@mohammediqbal-o6c">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Ninjaskeptic">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="60 Minutes">
+  <data key="d0">1.6879693191022756e-05</data>
+  <data key="d1">0.14488741859088097</data>
+</node>
+<node id="@johncisney15">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@sabishivivalakitten3918">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@MTx485">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Wake-the-Woke">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Kopa_Malphas">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@warframewarframe5095">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@shanetuihalangingie8250">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@JamesE300">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@miloinindo">
+  <data key="d0">5.479051472741492e-07</data>
+  <data key="d1">0.052948890514939895</data>
+</node>
+<node id="@coconutaccount1704">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Báo VietNamNet">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Negocios TV">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@olgalidiajavier6373">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@LuisColom-g7y">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@hugoguevara.">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@I-ms7ri">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Lanutriatraviesa">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Leodanislopez-s7l">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@l.d.gvictorruvalcabacarden9955">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@patriayvida688">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@milo83403">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@motorhead6164">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@andremimoun1137">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@shaunthesheep1416">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@MrG.42">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@DanBeech-ht7sw">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bradnowel">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tonydfixertonydfixer9113">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@countryside2758">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@LSturboguy">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@geoffj54">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@davidlister3851">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="LiveNOW from FOX">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@jennifergordon3206">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ingridbennett7672">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@erice4230">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tonyduong70">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cherieherzog176">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cecilial7707">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Kevin.W.">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@DserussE">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@RCM-s5r">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@chinsukyi1938">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="TRT World">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@omaralahmadi186">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Cooliecoolsify">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bigenginesattack2995">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Sharon-fw9qw">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@troymargelofsky1131">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@KamranKhan7-21Code">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@BeHappy-mq1mo">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@KCayote">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ineedscissors6176">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Global News">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@WorldLover-f1y">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@brotherdon007">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@wilsonwilsonrussell">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Andredelagarde">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@dewdrops7822">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@damv93">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tommyg5261">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Tomato-ripe">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@mediamused3240">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@spamanator666">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="Telewizja Republika">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@karolostaowski5292">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@3jkalskfhaidhnfjlkdf">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@discoit5770">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@mrramzesii5047">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@gurmidzykon">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Dyrektor-q6s">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@essasito1919">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@michaw.1725">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@grzegorzjaworski1366">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@florianzet5610">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="MSNBC">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@thomasmanning829">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@avivazaveri">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ericstephenson1896">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Bl0ndB0mb">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Rb-ey5ez">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@josacra">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@DarleneKlammer">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@JamesMata-v7y">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@shim_89">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@47colton">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@patliteraryworks8947">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Christian-vy9fs">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@FAHADALMUTAIRII">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@dugdug007">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@OmasgegenDemokratie">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bmac2012">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@yochevedbrachasimon4979">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@rexpayne7836">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@leonwuaf">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="The Late Show with Stephen Colbert">
+  <data key="d0">9.504046977716944e-06</data>
+  <data key="d1">0.1347789940380288</data>
+</node>
+<node id="@VV-bk1wv">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@100Aninna">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@sandrajohnson2489">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@wairimumukuria959">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ViroVV">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@zachhubbard4458">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@niranjkumar8317">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@jason4273">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cogboy302">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="The View">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@PiecesMissing">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ttrippa1295">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@tonyrossbackinthedaymusicv3107">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ZMan48">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@rudolphozalez429">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ClassicRock-SER">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@johhanwindsalor9478">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@triviumup05">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@lancecarhart415">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@emmaivy586">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="news.com.au">
+  <data key="d0">5.289391998685061e-06</data>
+  <data key="d1">0.09627071002716343</data>
+</node>
+<node id="@Use1545">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@quasimodem5260">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@SJM1678">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@seek1028">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bahjo7279">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@bazzmcfury9550">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@johnz1505">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@anthonyfisher5076">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@jeffn1384">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@clwu98">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@santiljanomalaj">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@KarinFourie-q8l">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@cyradus">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@norrisrico">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@petermcglone135">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@kennyjuarez6312">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@Tomscomment">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ruththomas9488">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<node id="@ChappySinclaire">
+  <data key="d0">2.107327489515959e-08</data>
+  <data key="d1">0.04813535501358172</data>
+</node>
+<edge source="@mollyesewebster4917" target="Brian Tyler Cohen"/>
+<edge source="@bouncyfun3" target="Brian Tyler Cohen"/>
+<edge source="@catherineottilio3273" target="Brian Tyler Cohen"/>
+<edge source="@WhitlowEntertainmentBureau" target="Brian Tyler Cohen"/>
+<edge source="@ryanfauth3790" target="Brian Tyler Cohen"/>
+<edge source="@geezzyy_8162" target="Brian Tyler Cohen"/>
+<edge source="@geezzyy_8162" target="David Pakman Show"/>
+<edge source="@geezzyy_8162" target="60 Minutes"/>
+<edge source="@clydehinman7810" target="Brian Tyler Cohen"/>
+<edge source="@SimonMatthews-h8k" target="Brian Tyler Cohen"/>
+<edge source="@romandevivo1163" target="Brian Tyler Cohen"/>
+<edge source="@Urliterallystupid" target="Brian Tyler Cohen"/>
+<edge source="@toqtoq3361" target="Jimmy Kimmel Live"/>
+<edge source="@d.99nightwing" target="Jimmy Kimmel Live"/>
+<edge source="@alenjenkins6121" target="Jimmy Kimmel Live"/>
+<edge source="@kevin10000" target="Jimmy Kimmel Live"/>
+<edge source="@MikeSavage-i9r" target="Jimmy Kimmel Live"/>
+<edge source="@kevinvaughan5932" target="Jimmy Kimmel Live"/>
+<edge source="@cherylgrec9701" target="Jimmy Kimmel Live"/>
+<edge source="@Volk-ei9bx" target="Jimmy Kimmel Live"/>
+<edge source="@jesper1406" target="Jimmy Kimmel Live"/>
+<edge source="@michiganspencer6920" target="Jimmy Kimmel Live"/>
+<edge source="@CatherineTownsleyWilson" target="The Economist"/>
+<edge source="@trdhuy.00" target="The Economist"/>
+<edge source="@onehellofafisherman9629" target="The Economist"/>
+<edge source="@VictorKing-xo5ub" target="The Economist"/>
+<edge source="@meimei4469" target="The Economist"/>
+<edge source="@badabing8884" target="The Economist"/>
+<edge source="@c1b8" target="The Economist"/>
+<edge source="@JM-hb2xf" target="The Economist"/>
+<edge source="@cristiansoutside" target="The Economist"/>
+<edge source="@Jouc-5" target="The Economist"/>
+<edge source="@lynnjenkins8732" target="David Pakman Show"/>
+<edge source="@Sacha53Silver91" target="David Pakman Show"/>
+<edge source="@iscadean6038" target="David Pakman Show"/>
+<edge source="@lisbeth6911" target="David Pakman Show"/>
+<edge source="" target="David Pakman Show"/>
+<edge source="@cymaz100" target="David Pakman Show"/>
+<edge source="@breadyegg" target="David Pakman Show"/>
+<edge source="@paulbird3235" target="David Pakman Show"/>
+<edge source="@nomis777" target="David Pakman Show"/>
+<edge source="@micahfoley9572" target="David Pakman Show"/>
+<edge source="@attacksnake" target="CNN"/>
+<edge source="@TheMadmacs" target="CNN"/>
+<edge source="@whithornanddistrictburnscl612" target="CNN"/>
+<edge source="@gregmuni8162" target="CNN"/>
+<edge source="@JoeyKeo-rm3kw" target="CNN"/>
+<edge source="@erictrungraoulvo-ha9812" target="CNN"/>
+<edge source="@FaliduTwaibu-zu2sz" target="CNN"/>
+<edge source="@my.0224" target="CNN"/>
+<edge source="@WelstonDatcher" target="Jesse Dollemore"/>
+<edge source="@DavidMcDonald-z4u" target="Jesse Dollemore"/>
+<edge source="@maxtornogood" target="Jesse Dollemore"/>
+<edge source="@MrJoebotello" target="Jesse Dollemore"/>
+<edge source="@ralphhodges4358" target="Jesse Dollemore"/>
+<edge source="@catherinephonevalencia2937" target="Jesse Dollemore"/>
+<edge source="@jeanettefurneau4579" target="Jesse Dollemore"/>
+<edge source="@leejohnson130" target="Jesse Dollemore"/>
+<edge source="@pc2908" target="Jesse Dollemore"/>
+<edge source="@mick7even" target="Jesse Dollemore"/>
+<edge source="@darshanakaivalya8748" target="CNN"/>
+<edge source="@stephanefematioh4022" target="CNN"/>
+<edge source="@The19610211" target="CNN"/>
+<edge source="@ayoutubehandle11" target="CNN"/>
+<edge source="@marciabryan9856" target="CNN"/>
+<edge source="@Trec-do3rg" target="CNN"/>
+<edge source="@Chukichev.Scientificmyths" target="CNN"/>
+<edge source="@cal6696" target="CNN"/>
+<edge source="@kevincarrillo7005" target="CNN"/>
+<edge source="@thedavidpakmanshow" target="David Pakman Show"/>
+<edge source="@LeftyCrusher9000" target="@thedavidpakmanshow"/>
+<edge source="@mastakrafsta" target="@thedavidpakmanshow"/>
+<edge source="@shareefpeoples5317" target="@thedavidpakmanshow"/>
+<edge source="@stlrecon2475" target="@thedavidpakmanshow"/>
+<edge source="@tammyjohnson8924" target="@thedavidpakmanshow"/>
+<edge source="@jstaszak100" target="@thedavidpakmanshow"/>
+<edge source="@beatch42" target="@thedavidpakmanshow"/>
+<edge source="@bradhawk182" target="@thedavidpakmanshow"/>
+<edge source="@simplyentertaiment5330" target="@thedavidpakmanshow"/>
+<edge source="@maryannfarleymusic" target="@thedavidpakmanshow"/>
+<edge source="@John-c1m8d" target="David Pakman Show"/>
+<edge source="@philb4462" target="David Pakman Show"/>
+<edge source="@paulcunningham230" target="David Pakman Show"/>
+<edge source="@hienmango" target="David Pakman Show"/>
+<edge source="@AscheWholeProductions" target="David Pakman Show"/>
+<edge source="@kakeup" target="David Pakman Show"/>
+<edge source="@nathanjedrej792" target="David Pakman Show"/>
+<edge source="@DelorisCardine-d9x" target="MeidasTouch"/>
+<edge source="@DanielYudess" target="MeidasTouch"/>
+<edge source="@retrotony4119" target="MeidasTouch"/>
+<edge source="@EEEDWARDS" target="MeidasTouch"/>
+<edge source="@ominkan3129" target="MeidasTouch"/>
+<edge source="@grammysal" target="MeidasTouch"/>
+<edge source="@or123and" target="MeidasTouch"/>
+<edge source="@Sommers234" target="MeidasTouch"/>
+<edge source="@sp8vision" target="MeidasTouch"/>
+<edge source="@joebruzzese9288" target="Valuetainment"/>
+<edge source="@Jkrstulovich" target="Valuetainment"/>
+<edge source="@user-cptpwp" target="Valuetainment"/>
+<edge source="@joscreemers4360" target="Valuetainment"/>
+<edge source="@Kingleon01n" target="Valuetainment"/>
+<edge source="@whatsgoingon1011" target="Valuetainment"/>
+<edge source="@lmoney041" target="Valuetainment"/>
+<edge source="@Psidream1337" target="Valuetainment"/>
+<edge source="@dibbyd1199" target="Valuetainment"/>
+<edge source="@onethou9014" target="Valuetainment"/>
+<edge source="@chriscuomo" target="The Chris Cuomo Project"/>
+<edge source="@slaypner4997" target="@chriscuomo"/>
+<edge source="@billkeaveney1526" target="@chriscuomo"/>
+<edge source="@bamagirl5454" target="@chriscuomo"/>
+<edge source="@JustAguy_Melo" target="@chriscuomo"/>
+<edge source="@Aboynamedsue7-cm" target="@chriscuomo"/>
+<edge source="@KarlaO1986" target="@chriscuomo"/>
+<edge source="@edcarrasco4093" target="@chriscuomo"/>
+<edge source="@christopher33445" target="@chriscuomo"/>
+<edge source="@InternetSearchBibleErrors" target="@chriscuomo"/>
+<edge source="@in-spir4197" target="@chriscuomo"/>
+<edge source="@PauloDanielCosta-yq2gl" target="@chriscuomo"/>
+<edge source="@ausragumbeleviciene5416" target="@chriscuomo"/>
+<edge source="@renjiththariath7831" target="@chriscuomo"/>
+<edge source="@tomkruk2585" target="@chriscuomo"/>
+<edge source="@rebelliousbrands3253" target="@chriscuomo"/>
+<edge source="@tessab2800" target="@chriscuomo"/>
+<edge source="@RyanJ-e7q" target="@chriscuomo"/>
+<edge source="@123m-n5g" target="The Chris Cuomo Project"/>
+<edge source="@Zdashable" target="The Chris Cuomo Project"/>
+<edge source="@dawhite115" target="The Chris Cuomo Project"/>
+<edge source="@hannesvisagie7558" target="The Chris Cuomo Project"/>
+<edge source="@jrl9319" target="The Chris Cuomo Project"/>
+<edge source="@ojd333" target="The Chris Cuomo Project"/>
+<edge source="@IFYOUWANTITGOGETIT" target="The Chris Cuomo Project"/>
+<edge source="@harlanjackson6112" target="The Chris Cuomo Project"/>
+<edge source="@GrantLeeEdwards" target="The Chris Cuomo Project"/>
+<edge source="@tposeinify" target="Jimmy Kimmel Live"/>
+<edge source="@hamhead2765" target="Jimmy Kimmel Live"/>
+<edge source="@ShannonJacobs0" target="Jimmy Kimmel Live"/>
+<edge source="@ShannonJacobs0" target="@ShannonJacobs0"/>
+<edge source="@hootanm9090" target="Jimmy Kimmel Live"/>
+<edge source="@Cozyriots" target="Jimmy Kimmel Live"/>
+<edge source="@merrandakimble2196" target="Jimmy Kimmel Live"/>
+<edge source="@OtaconProductionsUSA" target="Jimmy Kimmel Live"/>
+<edge source="@cinderspaced4257" target="Jimmy Kimmel Live"/>
+<edge source="@stevelaferney3579" target="Jimmy Kimmel Live"/>
+<edge source="@iwantcheesypuffs" target="Jimmy Kimmel Live"/>
+<edge source="@britastertern-gill4961" target="Fox News"/>
+<edge source="@hockleongngajoshua9627" target="Fox News"/>
+<edge source="@dorothylambert5223" target="Fox News"/>
+<edge source="@Ralph94967" target="Fox News"/>
+<edge source="@robertmarshall8277" target="Fox News"/>
+<edge source="@davidharris30" target="Fox News"/>
+<edge source="@andyq752" target="Fox News"/>
+<edge source="@Jason_Vols" target="Fox News"/>
+<edge source="@يوسفسلهامي-ز6ح" target="Fox News"/>
+<edge source="@gusman37" target="Fox News"/>
+<edge source="@innocentstate" target="FRANCE 24"/>
+<edge source="@HectorKADJA" target="FRANCE 24"/>
+<edge source="@aidabusch852" target="FRANCE 24"/>
+<edge source="@HommeTerre" target="FRANCE 24"/>
+<edge source="@marinechollet7060" target="FRANCE 24"/>
+<edge source="@justinlungunya8959" target="FRANCE 24"/>
+<edge source="@stevecochrane9531" target="FRANCE 24"/>
+<edge source="@Martin-r8w1x" target="FRANCE 24"/>
+<edge source="@MarcDodson-z5m" target="NowThis Impact"/>
+<edge source="@RandyReagan-k4f" target="NowThis Impact"/>
+<edge source="@lwh7301" target="NowThis Impact"/>
+<edge source="@daringmore6892" target="NowThis Impact"/>
+<edge source="@goatmealcookies7421" target="NowThis Impact"/>
+<edge source="@americansagainsttrump1337" target="NowThis Impact"/>
+<edge source="@LGAussie" target="NowThis Impact"/>
+<edge source="@actors504" target="NowThis Impact"/>
+<edge source="@k.l7524" target="Sky News"/>
+<edge source="@Morning404" target="Sky News"/>
+<edge source="@Handlebar-MustDash" target="Sky News"/>
+<edge source="@menchiemartinez6905" target="Sky News"/>
+<edge source="@chaddrake1276" target="Sky News"/>
+<edge source="@Islam-o1m1l" target="Sky News"/>
+<edge source="@LisaPavelka" target="Sky News"/>
+<edge source="@paulpanther5030" target="Sky News"/>
+<edge source="@mohammediqbal-o6c" target="Sky News"/>
+<edge source="@Ninjaskeptic" target="Sky News"/>
+<edge source="@Ninjaskeptic" target="TRT World"/>
+<edge source="@johncisney15" target="60 Minutes"/>
+<edge source="@sabishivivalakitten3918" target="60 Minutes"/>
+<edge source="@MTx485" target="60 Minutes"/>
+<edge source="@Wake-the-Woke" target="60 Minutes"/>
+<edge source="@Kopa_Malphas" target="60 Minutes"/>
+<edge source="@warframewarframe5095" target="60 Minutes"/>
+<edge source="@shanetuihalangingie8250" target="60 Minutes"/>
+<edge source="@JamesE300" target="60 Minutes"/>
+<edge source="@miloinindo" target="60 Minutes"/>
+<edge source="@coconutaccount1704" target="@miloinindo"/>
+<edge source="@olgalidiajavier6373" target="Negocios TV"/>
+<edge source="@LuisColom-g7y" target="Negocios TV"/>
+<edge source="@hugoguevara." target="Negocios TV"/>
+<edge source="@I-ms7ri" target="Negocios TV"/>
+<edge source="@Lanutriatraviesa" target="Negocios TV"/>
+<edge source="@Leodanislopez-s7l" target="Negocios TV"/>
+<edge source="@l.d.gvictorruvalcabacarden9955" target="Negocios TV"/>
+<edge source="@patriayvida688" target="Negocios TV"/>
+<edge source="@milo83403" target="Negocios TV"/>
+<edge source="@motorhead6164" target="Negocios TV"/>
+<edge source="@andremimoun1137" target="MeidasTouch"/>
+<edge source="@shaunthesheep1416" target="MeidasTouch"/>
+<edge source="@shaunthesheep1416" target="60 Minutes"/>
+<edge source="@MrG.42" target="MeidasTouch"/>
+<edge source="@DanBeech-ht7sw" target="MeidasTouch"/>
+<edge source="@bradnowel" target="MeidasTouch"/>
+<edge source="@tonydfixertonydfixer9113" target="MeidasTouch"/>
+<edge source="@countryside2758" target="MeidasTouch"/>
+<edge source="@LSturboguy" target="MeidasTouch"/>
+<edge source="@geoffj54" target="MeidasTouch"/>
+<edge source="@davidlister3851" target="MeidasTouch"/>
+<edge source="@jennifergordon3206" target="LiveNOW from FOX"/>
+<edge source="@ingridbennett7672" target="LiveNOW from FOX"/>
+<edge source="@erice4230" target="LiveNOW from FOX"/>
+<edge source="@tonyduong70" target="LiveNOW from FOX"/>
+<edge source="@cherieherzog176" target="LiveNOW from FOX"/>
+<edge source="@cecilial7707" target="LiveNOW from FOX"/>
+<edge source="@Kevin.W." target="LiveNOW from FOX"/>
+<edge source="@DserussE" target="LiveNOW from FOX"/>
+<edge source="@RCM-s5r" target="LiveNOW from FOX"/>
+<edge source="@chinsukyi1938" target="LiveNOW from FOX"/>
+<edge source="@omaralahmadi186" target="TRT World"/>
+<edge source="@Cooliecoolsify" target="TRT World"/>
+<edge source="@bigenginesattack2995" target="TRT World"/>
+<edge source="@Sharon-fw9qw" target="TRT World"/>
+<edge source="@troymargelofsky1131" target="TRT World"/>
+<edge source="@KamranKhan7-21Code" target="TRT World"/>
+<edge source="@BeHappy-mq1mo" target="TRT World"/>
+<edge source="@KCayote" target="TRT World"/>
+<edge source="@ineedscissors6176" target="TRT World"/>
+<edge source="@WorldLover-f1y" target="Global News"/>
+<edge source="@brotherdon007" target="Global News"/>
+<edge source="@wilsonwilsonrussell" target="Global News"/>
+<edge source="@Andredelagarde" target="Global News"/>
+<edge source="@dewdrops7822" target="Global News"/>
+<edge source="@damv93" target="Global News"/>
+<edge source="@tommyg5261" target="Global News"/>
+<edge source="@Tomato-ripe" target="Global News"/>
+<edge source="@mediamused3240" target="Global News"/>
+<edge source="@spamanator666" target="Global News"/>
+<edge source="@karolostaowski5292" target="Telewizja Republika"/>
+<edge source="@3jkalskfhaidhnfjlkdf" target="Telewizja Republika"/>
+<edge source="@discoit5770" target="Telewizja Republika"/>
+<edge source="@mrramzesii5047" target="Telewizja Republika"/>
+<edge source="@gurmidzykon" target="Telewizja Republika"/>
+<edge source="@Dyrektor-q6s" target="Telewizja Republika"/>
+<edge source="@essasito1919" target="Telewizja Republika"/>
+<edge source="@michaw.1725" target="Telewizja Republika"/>
+<edge source="@grzegorzjaworski1366" target="Telewizja Republika"/>
+<edge source="@florianzet5610" target="Telewizja Republika"/>
+<edge source="@thomasmanning829" target="MSNBC"/>
+<edge source="@avivazaveri" target="MSNBC"/>
+<edge source="@ericstephenson1896" target="MSNBC"/>
+<edge source="@Bl0ndB0mb" target="MSNBC"/>
+<edge source="@Rb-ey5ez" target="MSNBC"/>
+<edge source="@josacra" target="MSNBC"/>
+<edge source="@DarleneKlammer" target="MSNBC"/>
+<edge source="@JamesMata-v7y" target="MSNBC"/>
+<edge source="@shim_89" target="MSNBC"/>
+<edge source="@47colton" target="MSNBC"/>
+<edge source="@patliteraryworks8947" target="60 Minutes"/>
+<edge source="@Christian-vy9fs" target="60 Minutes"/>
+<edge source="@FAHADALMUTAIRII" target="60 Minutes"/>
+<edge source="@dugdug007" target="60 Minutes"/>
+<edge source="@OmasgegenDemokratie" target="60 Minutes"/>
+<edge source="@bmac2012" target="60 Minutes"/>
+<edge source="@yochevedbrachasimon4979" target="60 Minutes"/>
+<edge source="@rexpayne7836" target="60 Minutes"/>
+<edge source="@leonwuaf" target="60 Minutes"/>
+<edge source="@VV-bk1wv" target="The Late Show with Stephen Colbert"/>
+<edge source="@100Aninna" target="The Late Show with Stephen Colbert"/>
+<edge source="@sandrajohnson2489" target="The Late Show with Stephen Colbert"/>
+<edge source="@wairimumukuria959" target="The Late Show with Stephen Colbert"/>
+<edge source="@ViroVV" target="The Late Show with Stephen Colbert"/>
+<edge source="@zachhubbard4458" target="The Late Show with Stephen Colbert"/>
+<edge source="@niranjkumar8317" target="The Late Show with Stephen Colbert"/>
+<edge source="@jason4273" target="The Late Show with Stephen Colbert"/>
+<edge source="@cogboy302" target="The Late Show with Stephen Colbert"/>
+<edge source="@PiecesMissing" target="The View"/>
+<edge source="@ttrippa1295" target="The View"/>
+<edge source="@tonyrossbackinthedaymusicv3107" target="The View"/>
+<edge source="@ZMan48" target="The View"/>
+<edge source="@rudolphozalez429" target="The View"/>
+<edge source="@ClassicRock-SER" target="The View"/>
+<edge source="@johhanwindsalor9478" target="The View"/>
+<edge source="@triviumup05" target="The View"/>
+<edge source="@lancecarhart415" target="The View"/>
+<edge source="@emmaivy586" target="The View"/>
+<edge source="@Use1545" target="news.com.au"/>
+<edge source="@quasimodem5260" target="news.com.au"/>
+<edge source="@SJM1678" target="news.com.au"/>
+<edge source="@seek1028" target="news.com.au"/>
+<edge source="@bahjo7279" target="news.com.au"/>
+<edge source="@bazzmcfury9550" target="news.com.au"/>
+<edge source="@johnz1505" target="news.com.au"/>
+<edge source="@anthonyfisher5076" target="news.com.au"/>
+<edge source="@jeffn1384" target="news.com.au"/>
+<edge source="@clwu98" target="news.com.au"/>
+<edge source="@santiljanomalaj" target="The Late Show with Stephen Colbert"/>
+<edge source="@KarinFourie-q8l" target="The Late Show with Stephen Colbert"/>
+<edge source="@cyradus" target="The Late Show with Stephen Colbert"/>
+<edge source="@norrisrico" target="The Late Show with Stephen Colbert"/>
+<edge source="@petermcglone135" target="The Late Show with Stephen Colbert"/>
+<edge source="@kennyjuarez6312" target="The Late Show with Stephen Colbert"/>
+<edge source="@Tomscomment" target="The Late Show with Stephen Colbert"/>
+<edge source="@ruththomas9488" target="The Late Show with Stephen Colbert"/>
+<edge source="@ChappySinclaire" target="The Late Show with Stephen Colbert"/>
+</graph></graphml>
